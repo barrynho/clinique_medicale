@@ -1,0 +1,11 @@
+vendor/
+.git
+.gitignore
+node_modules/
+tmp/
+logs/
+README.md
+*.md
+*.log
+/.venv
+/.env
